@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Crescent's — Honest Algorithmic Trading Tools for MetaTrader 5</title>
+<meta name="description" content="Clean, fixed-lot gold trading EAs validated on real ticks with slippage. No grids, no martingale.">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Fira+Code:wght@300;400;500&family=Barlow+Condensed:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ЗАМЕНИ "CRESCENT'S" на свой бренд (поиск по файлам: Crescent's) -->
+<nav class="nav">
+  <a class="nav-logo" href="index.html">Crescent's</a>
+  <ul class="nav-links">
+    <li><a href="index.html" class="active">Home</a></li>
+    <li><a href="index.html#eas">Expert Advisors</a></li>
+    <li><a href="tools.html">Free Tools</a></li>
+    <li><a href="blog.html">Blog</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+  <div style="display:flex; gap:14px; align-items:center;">
+    <a class="nav-cta" href="index.html#eas">Explore EAs</a>
+    <button class="nav-burger" aria-label="menu">☰</button>
+  </div>
+</nav>
+
+<!-- ============ HERO ============ -->
+<header class="hero">
+  <div class="hero-art" aria-hidden="true">
+    <svg viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <radialGradient id="h-glow" cx="50%" cy="42%" r="62%">
+          <stop offset="0%" stop-color="#3A2A12"/>
+          <stop offset="42%" stop-color="#1C1208"/>
+          <stop offset="100%" stop-color="#0D0905"/>
+        </radialGradient>
+        <radialGradient id="h-sun" cx="50%" cy="50%" r="50%">
+          <stop offset="0%" stop-color="#E8D5A3" stop-opacity="0.5"/>
+          <stop offset="45%" stop-color="#C5A059" stop-opacity="0.16"/>
+          <stop offset="100%" stop-color="#C5A059" stop-opacity="0"/>
+        </radialGradient>
+      </defs>
+      <rect width="1440" height="900" fill="url(#h-glow)"/>
+      <circle cx="720" cy="390" r="430" fill="url(#h-sun)"/>
+      <g fill="#C5A059">
+        <circle cx="180" cy="170" r="2" opacity="0.5"/><circle cx="340" cy="640" r="1.6" opacity="0.35"/>
+        <circle cx="520" cy="120" r="1.4" opacity="0.4"/><circle cx="1240" cy="210" r="2" opacity="0.5"/>
+        <circle cx="1100" cy="700" r="1.6" opacity="0.35"/><circle cx="940" cy="90" r="1.4" opacity="0.45"/>
+        <circle cx="80" cy="460" r="1.8" opacity="0.4"/><circle cx="1380" cy="500" r="1.8" opacity="0.4"/>
+        <path d="M260 330 l4 10 10 4 -10 4 -4 10 -4 -10 -10 -4 10 -4z" opacity="0.55"/>
+        <path d="M1180 420 l4 10 10 4 -10 4 -4 10 -4 -10 -10 -4 10 -4z" opacity="0.45"/>
+        <path d="M720 760 l3 8 8 3 -8 3 -3 8 -3 -8 -8 -3 8 -3z" opacity="0.4"/>
+      </g>
+    </svg>
+  </div>
+  <div class="hero-vignette"></div>
+
+  <div class="hero-content">
+    <div class="eyebrow">MetaTrader 5 · XAUUSD · Fixed Lot</div>
+    <h1 class="hero-title">Honest <em>Algorithmic Trading Tools</em></h1>
+    <p class="hero-sub">No grids. No martingale. No fantasy “1000% a month.” Just clean, fixed-lot strategies — validated on real ticks with slippage, the same way they trade live.</p>
+    <div class="cta-group center">
+      <a class="btn-primary" href="index.html#eas">Explore the EAs →</a>
+      <a class="btn-ghost" href="index.html#demo">Try a free demo →</a>
+    </div>
+  </div>
+  <div class="scroll-hint">Scroll</div>
+</header>
+
+<!-- ============ WHY DIFFERENT ============ -->
+<section class="section center reveal">
+  <div class="eyebrow">The Philosophy</div>
+  <h2 class="section-title">Why this is <em>different</em></h2>
+  <p class="lead">Most robots hide their risk behind aggressive compounding curves that look amazing and blow up real accounts. I build the opposite:</p>
+  <ul class="checklist" style="max-width:640px; margin-left:auto; margin-right:auto;">
+    <li><span><strong>Fixed stop loss on every trade</strong> — no averaging into losses</span></li>
+    <li><span><strong>Validated on real ticks + slippage</strong>, not zero-spread fantasy</span></li>
+    <li><span><strong>Drawdown discipline</strong> over lottery numbers</span></li>
+    <li><span><strong>My own clean code</strong> — sold only officially, never resold or cracked</span></li>
+    <li><span><strong>Fast, honest support</strong> — I answer personally</span></li>
+  </ul>
+  <div class="note-box" style="max-width:640px; margin-left:auto; margin-right:auto;">
+    <h4>The Whole Brand</h4>
+    <p>I'd rather set honest expectations than overpromise. That's the whole brand.</p>
+  </div>
+</section>
+
+<div class="divider"><span>✦</span></div>
+
+<!-- ============ THE EAs ============ -->
+<section class="section center reveal" id="eas">
+  <div class="eyebrow">The Lineup</div>
+  <h2 class="section-title">The Expert <em>Advisors</em></h2>
+  <div class="card-grid cols-2">
+    <article class="card">
+      <img class="card-art" src="img/aurora_hero.jpg" alt="Aurora Golden Goddess" style="object-position: center 28%;">
+      <span class="card-tag">Gold · XAUUSD · M15</span>
+      <h3>🌅 Aurora <em>Golden Goddess</em></h3>
+      <p>Precision structure-breakout EA. Max drawdown under 3% over 4.5 years (fixed lot, real ticks). For traders who value low risk.</p>
+      <a class="card-link" href="aurora.html">Details →</a>
+    </article>
+    <article class="card">
+      <img class="card-art" src="img/midas_hero.jpg" alt="Midas The Golden Touch">
+      <span class="card-tag">Gold · XAUUSD · Sessions</span>
+      <h3>👑 Midas <em>The Golden Touch</em></h3>
+      <p>Session &amp; previous-day breakout EA with spread and news filters. Proven on the MQL5 Market with real buyers.</p>
+      <a class="card-link" href="midas.html">Details →</a>
+    </article>
+  </div>
+</section>
+
+<!-- ============ FREE TOOLS ============ -->
+<section class="section center reveal">
+  <div class="eyebrow">Open Hand</div>
+  <h2 class="section-title">Free <em>tools</em></h2>
+  <p class="lead" style="margin-bottom:0;">Trusted by hundreds of downloads on MQL5:</p>
+  <p style="margin-top:22px; font-family:var(--font-serif); font-style:italic; font-size:17px; letter-spacing:0.04em;" class="gold-serif">Aurelius · SmartTrailingStop Universal · EquityGuard Risk Manager</p>
+  <div class="cta-group center" style="margin-top:40px;">
+    <a class="btn-ghost" href="tools.html">Get them free →</a>
+  </div>
+</section>
+
+<div class="divider"><span>✦</span></div>
+
+<!-- ============ DEMO ============ -->
+<section class="section center reveal" id="demo">
+  <div class="eyebrow">No Blind Faith</div>
+  <h2 class="section-title">Test before <em>you trust</em></h2>
+  <p class="lead" style="margin:0 auto;">Every EA has a free demo in the MetaTrader Strategy Tester. Run it on your own broker, see exactly how it behaves — then decide. No pressure.</p>
+</section>
+
+<!-- ============ SUBSCRIBE ============ -->
+<section class="section reveal" id="subscribe">
+  <div class="subscribe-box">
+    <div class="eyebrow">📩 Stay Updated</div>
+    <h2 class="section-title" style="font-size:clamp(32px,4.5vw,52px);">New releases &amp; <em>honest backtests</em></h2>
+    <p class="lead" style="margin:14px auto 0;">No spam. Unsubscribe anytime.</p>
+    <!-- Вставь action URL своего email-провайдера (Mailchimp/Buttondown/ConvertKit) -->
+    <form class="subscribe-form" method="post">
+      <input type="email" name="email" placeholder="your@email.com" required>
+      <button class="btn-primary" type="submit">Subscribe</button>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="foot-logo">Crescent's</div>
+  <div class="foot-links">
+    <a href="index.html">Home</a><a href="aurora.html">Aurora</a><a href="midas.html">Midas</a>
+    <a href="tools.html">Free Tools</a><a href="blog.html">Blog</a><a href="contact.html">Contact</a>
+  </div>
+  <p class="legal">© 2026 Crescent's. EAs available exclusively on the MQL5 Market.<br>
+  Trading leveraged instruments carries high risk and may result in loss of capital. Backtests are not a guarantee of future results. Not financial advice.</p>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

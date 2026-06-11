@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Blog — Honest Backtests & Trading Notes | Crescent's</title>
+<meta name="description" content="Honest backtests, release notes and algorithmic trading notes for MetaTrader 5.">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Fira+Code:wght@300;400;500&family=Barlow+Condensed:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav class="nav">
+  <a class="nav-logo" href="index.html">Crescent's</a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="index.html#eas">Expert Advisors</a></li>
+    <li><a href="tools.html">Free Tools</a></li>
+    <li><a href="blog.html" class="active">Blog</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+  <div style="display:flex; gap:14px; align-items:center;">
+    <a class="nav-cta" href="index.html#subscribe">Subscribe</a>
+    <button class="nav-burger" aria-label="menu">☰</button>
+  </div>
+</nav>
+
+<header class="hero" style="min-height:56vh;">
+  <div class="hero-art" aria-hidden="true">
+    <svg viewBox="0 0 1440 600" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <radialGradient id="b-glow" cx="50%" cy="28%" r="75%">
+          <stop offset="0%" stop-color="#2A1B0C"/><stop offset="100%" stop-color="#0D0905"/>
+        </radialGradient>
+      </defs>
+      <rect width="1440" height="600" fill="url(#b-glow)"/>
+      <g fill="#C5A059">
+        <path d="M340 200 l4 10 10 4 -10 4 -4 10 -4 -10 -10 -4 10 -4z" opacity="0.5"/>
+        <circle cx="1100" cy="180" r="2" opacity="0.45"/><circle cx="220" cy="400" r="1.6" opacity="0.35"/>
+      </g>
+    </svg>
+  </div>
+  <div class="hero-content">
+    <div class="eyebrow">Notes From The Forge</div>
+    <h1 class="hero-title" style="font-size:clamp(48px,7vw,96px);">The <em>Blog</em></h1>
+    <p class="hero-sub">Honest backtests, release notes, and what I learn building gold EAs. No hype — just the work.</p>
+  </div>
+</header>
+
+<!-- Посты-образцы: замени на реальные статьи -->
+<section class="section reveal" style="padding-top:30px;">
+  <div class="card-grid cols-3">
+    <a class="card post-card" href="#">
+      <span class="date">— Coming soon</span>
+      <h3>Why I validate on <em>real ticks + slippage</em></h3>
+      <p>Zero-spread backtests are how losing robots get five-star sales pages. Here is what changes when you test like you trade.</p>
+      <span class="card-link">Read →</span>
+    </a>
+    <a class="card post-card" href="#">
+      <span class="date">— Coming soon</span>
+      <h3>Fixed lot vs <em>risk-percent curves</em></h3>
+      <p>The “hockey stick” equity curve is a marketing instrument, not a trading result. How compounding hides drawdown risk.</p>
+      <span class="card-link">Read →</span>
+    </a>
+    <a class="card post-card" href="#">
+      <span class="date">— Coming soon</span>
+      <h3>Why gold needs a <em>spread filter</em></h3>
+      <p>XAUUSD spreads explode around news and rollover. The filter that keeps Aurora and Midas out of toxic fills.</p>
+      <span class="card-link">Read →</span>
+    </a>
+  </div>
+  <div class="note-box" style="max-width:720px; margin:60px auto 0;">
+    <h4>📩 Don't Miss A Post</h4>
+    <p>New releases, updates and honest backtests land in the newsletter first. <a href="index.html#subscribe" style="color:var(--gold);">Subscribe here →</a></p>
+  </div>
+</section>
+
+<footer>
+  <div class="foot-logo">Crescent's</div>
+  <div class="foot-links">
+    <a href="index.html">Home</a><a href="aurora.html">Aurora</a><a href="midas.html">Midas</a>
+    <a href="tools.html">Free Tools</a><a href="blog.html">Blog</a><a href="contact.html">Contact</a>
+  </div>
+  <p class="legal">© 2026 Crescent's. EAs available exclusively on the MQL5 Market.<br>
+  Trading leveraged instruments carries high risk and may result in loss of capital. Backtests are not a guarantee of future results. Not financial advice.</p>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
