@@ -267,6 +267,18 @@ body.theme-midas .hero-fade {
   min-height: 230px; color: var(--text-muted); font-size: 9px; letter-spacing: 0.3em; text-transform: uppercase;
   background: var(--bg2); text-align: center; padding: 20px; line-height: 2.4;
 }
+.shots { display: grid; gap: 22px; margin-top: 40px; }
+.shot {
+  border: 1px solid var(--border); border-radius: 4px; overflow: hidden;
+  background: #000; box-shadow: 0 14px 44px rgba(0,0,0,0.5);
+}
+.shot img { width: 100%; height: auto; display: block; }
+.shot .shot-cap {
+  font-size: 8.5px; letter-spacing: 0.28em; text-transform: uppercase; color: var(--text-dim);
+  padding: 13px 18px; border-top: 1px solid var(--border); background: var(--surface);
+  display: flex; align-items: center; gap: 10px;
+}
+.shot .shot-cap::before { content: '✦'; color: var(--gold); }
 .num-steps { counter-reset: step; list-style: none; display: grid; gap: 34px; margin-top: 50px; text-align: left; }
 .num-steps li { display: grid; grid-template-columns: 64px 1fr; gap: 22px; align-items: start; }
 .num-steps li::before {
